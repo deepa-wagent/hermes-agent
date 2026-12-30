@@ -209,9 +209,9 @@ interface LibraryStateProps {
   filtered: boolean
   body: ReactNode
   error: unknown
-  /** Items of the shown kind the index holds, hidden ones included. */
+  /** The shown kind's items the index holds, hidden ones included. */
   indexed: number
-  /** Items of the shown kind the view's list names, hidden ones included. */
+  /** The shown kind's items the view's list names, hidden ones included. */
   listed: number
   loading: boolean
   /** The search that found nothing ('' when none is typed). */
@@ -235,7 +235,6 @@ function LibraryState({
   shown,
   tab
 }: LibraryStateProps) {
-  const { t } = useI18n()
   const copy = useLibraryCopy()
 
   return (
@@ -308,12 +307,13 @@ export function LibraryPage(props: ComponentProps<'section'>) {
   const filters = reconcileBrowse(chats, browse)
   const ordered = useMemo(() => browseItems(items, chats, filters), [items, chats, filters])
   const selection = useLibrarySelection(items, chats)
+  const checkIndex = index.refresh
 
   const refreshItems = useCallback(() => {
     forgetImageReads()
 
-    return index.refresh()
-  }, [index.refresh])
+    return checkIndex()
+  }, [checkIndex])
 
   useEffect(() => forgetImageReads, [])
   useRefreshHotkey(() => void refreshItems())
