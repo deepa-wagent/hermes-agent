@@ -87,6 +87,7 @@ import {
   registerGatewaySwitchLifecycle
 } from '@/store/gateway-switch'
 import { forgetItemIndexOwner } from '@/store/item-index'
+import { forgetLibraryKeep } from '@/store/library-keep'
 import { watchLocalRuntimeJobs } from '@/store/local-runtime-jobs'
 import { noteMachineUpdating } from '@/store/machine-updating'
 import { notify, notifyError } from '@/store/notifications'
@@ -1507,6 +1508,7 @@ export function useGatewayBoot({
         forgetSessionOwnerHintsForConnection(payload.connectionId)
         forgetItemIndexOwner(payload.connectionId)
         clearRecentPagesForConnection(payload.connectionId)
+        forgetLibraryKeep(payload.connectionId)
       }
     })
 
