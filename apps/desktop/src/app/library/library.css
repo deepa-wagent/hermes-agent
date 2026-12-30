@@ -465,10 +465,15 @@
 }
 
 .library-view-bar > p {
-  width: 100%;
+  min-width: 0;
+  flex: 1;
   margin: 0;
   color: var(--portal-text-tertiary);
   font-size: var(--portal-type-meta-size);
+}
+
+.library-view-bar > .library-view-missing {
+  flex-basis: 100%;
 }
 
 /* ── Pager (1163:18242): "1–24 of 161 images ‹ 1 2 3 … 7 ›" at the end ── */

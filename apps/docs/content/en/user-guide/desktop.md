@@ -425,6 +425,8 @@ If Desktop closes before an image message is acknowledged, reopen its original c
 
 The **Artifacts** view collects what your sessions generate — **images, files, and links** — into one searchable, browsable gallery. Open it from the sidebar, the command palette (**Artifacts — Browse generated outputs**), or a `nav.artifacts` shortcut you bind yourself. It indexes recent session outputs automatically; every artifact shows which session produced it with a jump back to that chat, and images and files open in a preview with download / open-in-browser / copy actions.
 
+In the redesigned layout this view is the **Library**. The menu on each card and row adds an item to **favorites** or to a **collection** you name, or hides it from the Library. The **Saved** menu beside the search field shows your favorites, collections, recently opened and hidden items, and saves the current search so you can run it again later. These lists belong to the connection you are on and are kept in this app or browser, so they do not follow you to another device. Hiding an item or deleting a collection can be undone and never changes a file. Favorites and collected items stay listed after their chat drops out of the recent chats the Library reads; an image that exists only inside its chat is the exception.
+
 ### Windows, tabs & panes
 
 The app is built for working on several things at once:
