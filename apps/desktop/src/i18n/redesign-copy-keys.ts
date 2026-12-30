@@ -28,6 +28,7 @@ import { discoveryCopy } from '@/app/discovery/discovery-copy'
 import { firstTimeCopy } from '@/app/discovery/first-time-copy'
 import { usageStatsCopy } from '@/app/discovery/usage-stats-copy'
 import { libraryCopy } from '@/app/library/library-copy'
+import { libraryKeepCopy } from '@/app/library/library-keep-copy'
 import { libraryPreviewCopy } from '@/app/library/library-preview-copy'
 import { librarySelectionCopy } from '@/app/library/library-selection-copy'
 import { pageFrameCopy } from '@/app/overlays/page-frame-copy'
@@ -69,6 +70,7 @@ export const REDESIGN_COPY_MODULES: readonly RedesignCopy<unknown>[] = [
   firstTimeCopy,
   hiddenAgentCopy,
   libraryCopy,
+  libraryKeepCopy,
   libraryPreviewCopy,
   librarySelectionCopy,
   lightRipgrepCopy,
